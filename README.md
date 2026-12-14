@@ -13,7 +13,9 @@ To start it with Windows, right-click the usage strip and choose **Start with Wi
 
 ## Updates
 
-The installed app checks this repository's releases shortly after it starts and then every 6 hours. It downloads a new version in the background, then restarts into it when none of its windows are open. To turn that off, use **Settings > General > Install updates automatically**; you can still choose **Check for updates** in the right-click menu.
+The installed app checks this repository's releases shortly after it starts and then every 6 hours. When there is a new version, it asks first: a Windows notification and an **Install** button in its panel. Nothing is downloaded until you choose to install. You can also choose **Check for updates** in the right-click menu.
+
+To update without being asked, right-click the strip and choose **Updates > Install without asking**, or use **Settings > General**. The app then downloads new versions in the background and restarts into them when none of its windows are open.
 
 ## Publish a new version
 

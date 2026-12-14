@@ -33,3 +33,7 @@ To build locally without publishing:
 ```powershell
 ./build.ps1 -Version 1.2.0 -Source ..\AU_Usage_Meter
 ```
+
+## License
+
+[MIT](LICENSE)
